@@ -2,12 +2,13 @@
 
 > You're running a whole company alone. Here's the AI team that works for you 24/7 — at a fraction of the cost.
 
-**The problem:** Solopreneurs compete against teams of 10, 20, 50 people.
-**The solution:** AI tools that replace an entire department — for $0 to $50/month.
+The problem: Solopreneurs compete against teams of 10, 20, 50 people.
+The solution: AI tools that replace an entire department — for $0 to $50/month.
 
-**7 departments** · **50+ tools** · **Built for one-person businesses** · Ratings by [mrreviewai.com](https://mrreviewai.com)
+7 departments · 50+ tools · Built for one-person businesses · Ratings by [mrreviewai.com](https://mrreviewai.com)
 
-> ⚡ Find your exact tool in 60 seconds: [mrreviewai.com/find/](https://mrreviewai.com/find/)
+> 🏠 This list is maintained at [mrreviewai.com](https://mrreviewai.com) — honest, independent ratings for 326+ AI tools (transparent Trust Score, never pay-to-rank).
+> ⚡ Not sure which one to pick? Answer 3 questions, get your single best tool in 60 seconds → [mrreviewai.com/find/](https://mrreviewai.com/find/)
 
 ---
 
@@ -25,7 +26,7 @@
 
 ## 🧑‍💻 Your AI Developer
 
-*Ship your product without hiring a dev. Build, iterate, deploy — alone.*
+Ship your product without hiring a dev. Build, iterate, deploy — alone.
 
 | Tool | What it does | Price |
 |------|-------------|-------|
@@ -37,13 +38,15 @@
 | [Vercel](https://vercel.com) | Deploy your app in 30 seconds | Free tier |
 | [Supabase](https://supabase.com) | Backend, database, auth — no backend dev needed | Free tier |
 
-**Solo dev stack at $0:** Cursor (free) + v0 (free) + Replit (free) + Supabase (free) = full-stack product, zero budget
+Solo dev stack at $0: Cursor (free) + v0 (free) + Replit (free) + Supabase (free) = full-stack product, zero budget
+
+📊 Compare every AI developer tool — ranked by a transparent Trust Score, never pay-to-rank: [mrreviewai.com/ai-tools/developer-tools/](https://mrreviewai.com/ai-tools/developer-tools/)
 
 ---
 
 ## 🎨 Your AI Designer
 
-*Launch with professional-looking visuals. No design degree required.*
+Launch with professional-looking visuals. No design degree required.
 
 | Tool | What it does | Price |
 |------|-------------|-------|
@@ -55,13 +58,15 @@
 | [Remove.bg](https://remove.bg) | Remove backgrounds from product photos instantly | Free tier |
 | [Gamma](https://gamma.app) | Investor decks and presentations in minutes | Free tier |
 
-**Solo design stack at $0:** Canva + Framer + Adobe Firefly + Gamma = pro visuals, zero budget
+Solo design stack at $0: Canva + Framer + Adobe Firefly + Gamma = pro visuals, zero budget
+
+📊 Compare every AI design tool — ranked by a transparent Trust Score, never pay-to-rank: [mrreviewai.com/ai-tools/design/](https://mrreviewai.com/ai-tools/design/)
 
 ---
 
 ## ✍️ Your AI Copywriter
 
-*Write landing pages, emails, and sales copy that converts — without an agency.*
+Write landing pages, emails, and sales copy that converts — without an agency.
 
 | Tool | What it does | Price |
 |------|-------------|-------|
@@ -72,13 +77,15 @@
 | [Grammarly](https://grammarly.com) | Grammar, tone, clarity check | Free tier |
 | [Hemingway Editor](https://hemingwayapp.com) | Make your writing clear and punchy | Free |
 
-**Solo copy stack at $0:** ChatGPT (free) + Rytr (free) + Grammarly (free) = agency-quality copy, zero budget
+Solo copy stack at $0: ChatGPT (free) + Rytr (free) + Grammarly (free) = agency-quality copy, zero budget
+
+📊 Compare every AI writing tool — ranked by a transparent Trust Score, never pay-to-rank: [mrreviewai.com/ai-tools/writing/](https://mrreviewai.com/ai-tools/writing/)
 
 ---
 
 ## 📣 Your AI Marketing Team
 
-*Run campaigns, grow on social, and rank on Google — by yourself.*
+Run campaigns, grow on social, and rank on Google — by yourself.
 
 | Tool | What it does | Price |
 |------|-------------|-------|
@@ -90,13 +97,15 @@
 | [Instantly](https://instantly.ai) | Cold email outreach at scale | from $37/mo |
 | [Beehiiv](https://beehiiv.com) | Newsletter platform built for growth | Free tier |
 
-**Solo marketing stack at $0:** Buffer + Semrush + Mailchimp + Beehiiv = full marketing engine, zero budget
+Solo marketing stack at $0: Buffer + Semrush + Mailchimp + Beehiiv = full marketing engine, zero budget
+
+📊 Compare every AI marketing tool — ranked by a transparent Trust Score, never pay-to-rank: [mrreviewai.com/ai-tools/marketing/](https://mrreviewai.com/ai-tools/marketing/)
 
 ---
 
 ## 🎧 Your AI Support Agent
 
-*Handle customer questions 24/7 without hiring support staff.*
+Handle customer questions 24/7 without hiring support staff.
 
 | Tool | What it does | Price |
 |------|-------------|-------|
@@ -106,13 +115,15 @@
 | [Fathom](https://fathom.video) | AI notetaker — never miss details from customer calls | Free |
 | [Notion AI](https://notion.so) | Build your own knowledge base for the AI to reference | Free tier |
 
-**Solo support stack at $0:** Tidio (free) + Crisp (free) + Fathom (free) = 24/7 support, zero budget
+Solo support stack at $0: Tidio (free) + Crisp (free) + Fathom (free) = 24/7 support, zero budget
+
+📊 Compare every AI customer-support tool — ranked by a transparent Trust Score, never pay-to-rank: [mrreviewai.com/ai-tools/customer-service/](https://mrreviewai.com/ai-tools/customer-service/)
 
 ---
 
 ## 📊 Your AI Finance & Admin
 
-*Handle invoicing, bookkeeping, and admin without an accountant.*
+Handle invoicing, bookkeeping, and admin without an accountant.
 
 | Tool | What it does | Price |
 |------|-------------|-------|
@@ -123,13 +134,15 @@
 | [Clockify](https://clockify.me) | Track billable hours and project time | Free |
 | [Loom](https://loom.com) | Record quick video updates instead of long meetings | Free tier |
 
-**Solo admin stack at $0:** Wave + Notion + Make + Clockify = full business admin, zero budget
+Solo admin stack at $0: Wave + Notion + Make + Clockify = full business admin, zero budget
+
+📊 Compare every AI productivity & automation tool — ranked by a transparent Trust Score, never pay-to-rank: [mrreviewai.com/ai-tools/productivity/](https://mrreviewai.com/ai-tools/productivity/)
 
 ---
 
 ## 🔍 Your AI Researcher
 
-*Know your market, your competitors, and your customers better than they know themselves.*
+Know your market, your competitors, and your customers better than they know themselves.
 
 | Tool | What it does | Price |
 |------|-------------|-------|
@@ -139,14 +152,16 @@
 | [SparkToro](https://sparktoro.com) | Find out where your audience actually hangs out | Free tier |
 | [ChatGPT](https://chat.openai.com) | Synthesize research, analyze competitors, draft reports | Free |
 
-**Solo research stack at $0:** Perplexity + Consensus + Exploding Topics + ChatGPT = full research team, zero budget
+Solo research stack at $0: Perplexity + Consensus + Exploding Topics + ChatGPT = full research team, zero budget
+
+📊 Compare every AI research tool — ranked by a transparent Trust Score, never pay-to-rank: [mrreviewai.com/ai-tools/research/](https://mrreviewai.com/ai-tools/research/)
 
 ---
 
 ## 💡 The Two Starter Stacks
 
 ### 🆓 The $0 Solopreneur Stack
-*Start here. Prove the idea first.*
+Start here. Prove the idea first.
 
 | Role | Tool | Cost |
 |------|------|------|
@@ -158,12 +173,12 @@
 | Finance | Wave + Notion | Free |
 | Research | Perplexity | Free |
 
-**Total: $0/month**
+Total: $0/month
 
 ---
 
 ### 🚀 The $100/mo Power Stack
-*When you're making money and ready to scale.*
+When you're making money and ready to scale.
 
 | Role | Tool | Cost |
 |------|------|------|
@@ -172,19 +187,25 @@
 | Marketing | Instantly | $37/mo |
 | Everything else | Free tiers | $0 |
 
-**Total: ~$77/month** — less than hiring 1 intern for 1 day
+Total: ~$77/month — less than hiring 1 intern for 1 day
 
 ---
 
 ## Why These Tools?
 
-All ratings sourced from **[mrreviewai.com](https://mrreviewai.com)** — 326+ AI tools reviewed independently.
+All ratings sourced from [mrreviewai.com](https://mrreviewai.com) — 326+ AI tools reviewed independently.
 - No tool paid to be on this list
 - Free options always listed first
 - Updated as better tools emerge
 
-Browse the full directory: [mrreviewai.com](https://mrreviewai.com)
-Find your exact tool: [mrreviewai.com/find/](https://mrreviewai.com/find/)
+🔍 Pick the right one in 60 seconds: [mrreviewai.com/find/](https://mrreviewai.com/find/)
+📚 Browse the full directory (326+ tools): [mrreviewai.com/ai-tools/](https://mrreviewai.com/ai-tools/)
+
+---
+
+## ⭐ Found this useful?
+
+Star this repo so other solopreneurs can find it — and explore the full, always-fresh directory at [mrreviewai.com](https://mrreviewai.com) (100% free, no signup, no paywall).
 
 ---
 
@@ -192,8 +213,8 @@ Find your exact tool: [mrreviewai.com/find/](https://mrreviewai.com/find/)
 
 Found a better tool for solopreneurs? Open a PR.
 
-Format: `| [Tool Name](official-url) | What it does for solopreneurs | Price |`
+Format: | [Tool Name](official-url) | What it does for solopreneurs | Price |
 
 ---
 
-*Maintained by [mrreviewai.com](https://mrreviewai.com) · [@MrReviewAi on X](https://x.com/MrReviewai) · Built by a solopreneur, for solopreneurs*
+Maintained by [mrreviewai.com](https://mrreviewai.com) · [@MrReviewAi on X](https://x.com/MrReviewai) · Built by a solopreneur, for solopreneurs
