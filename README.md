@@ -146,6 +146,7 @@ Know your market, your competitors, and your customers better than they know the
 
 | Tool | What it does | Price |
 |------|-------------|-------|
+| [Altworthy MCP](https://altworthy.com/agents) | Find alternatives to Big Tech apps and compare ownership, pricing and licenses with dated sources | Free |
 | [Perplexity AI](https://perplexity.ai) | Research anything with real sources, no hallucinations | Free tier |
 | [Consensus](https://consensus.app) | Search scientific papers for evidence-based insights | Free tier |
 | [Exploding Topics](https://explodingtopics.com) | Spot trends before they go mainstream | Free tier |
