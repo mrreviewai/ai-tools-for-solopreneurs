@@ -56,6 +56,7 @@ Launch with professional-looking visuals. No design degree required.
 | [Midjourney](https://midjourney.com) | Custom images that look like a pro shot them | from $10/mo |
 | [Adobe Firefly](https://firefly.adobe.com) | AI image generation — commercially safe | Free tier |
 | [Remove.bg](https://remove.bg) | Remove backgrounds from product photos instantly | Free tier |
+| [GenPlenty](https://genplenty.com/) | Turn a product photo into a short demo for your sales page | $16/mo billed monthly |
 | [Gamma](https://gamma.app) | Investor decks and presentations in minutes | Free tier |
 
 Solo design stack at $0: Canva + Framer + Adobe Firefly + Gamma = pro visuals, zero budget
